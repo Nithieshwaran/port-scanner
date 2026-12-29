@@ -19,4 +19,4 @@ Port 135 is open
 - How TCP connections work using Python sockets
 - Committing and pushing with Git
 
-> Only scan systems you own or have permission to test.<img width="1851" height="1017" alt="image" src="https://github.com/user-attachments/assets/c155e2e6-a009-427f-80c8-d9003c3c84b1" />
+> Only scan systems you own or have permission to test.
